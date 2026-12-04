@@ -1,0 +1,8 @@
+{
+  "name": "RupeeLedger — Expense Tracker",
+  "description": "A clean, responsive personal expense tracker with Indian Rupee (₹) formatting, category analytics, search and filtering, and persistent localStorage storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
