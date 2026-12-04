@@ -74,3 +74,5 @@ Generated and refined using Google AI Studio.
 ## 📄 License
 
 This project is licensed under the MIT License.
+## Update
+Added a new section on the feature-update branch.
